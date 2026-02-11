@@ -1,0 +1,93 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f7f8fb;
+  color: #1a1f36;
+}
+
+header {
+  background: linear-gradient(135deg, #0f4c81, #2a6fa7);
+  color: white;
+  padding: 2rem;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.actions {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.form-inline {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.6rem;
+}
+
+input,
+button {
+  border: 1px solid #c8d1e2;
+  border-radius: 8px;
+  padding: 0.55rem 0.75rem;
+}
+
+button {
+  background: #0f62a5;
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+
+button.secondary {
+  background: #2d7e3f;
+}
+
+button.danger {
+  background: #b83838;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+  margin-top: 0;
+  font-size: 1rem;
+}
+
+.card a {
+  color: #0f62a5;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.alert {
+  margin-top: 0.75rem;
+  background: #e9f5ff;
+  color: #0f4c81;
+  border: 1px solid #b9ddff;
+  border-radius: 8px;
+  padding: 0.6rem 0.75rem;
+}

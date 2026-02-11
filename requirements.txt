@@ -1,0 +1,1 @@
+# Esta versión no requiere dependencias externas para ejecutar la app.
